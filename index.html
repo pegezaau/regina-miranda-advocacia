@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Regina Miranda | Advocacia em Porto Velho, RO</title>
+<meta name="description" content="Site institucional da advogada Regina de Almeida Miranda, em Porto Velho, RO. Atuação em Direito Civil, Previdenciário, de Família e Trabalhista, com consultoria e assessoria jurídica individualizada.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Regina Miranda | Advocacia">
+<meta property="og:description" content="Segurança jurídica para decisões importantes. Orientação jurídica individualizada em Porto Velho, RO.">
+<meta property="og:image" content="hero-arquitetura.jpg">
+<meta name="theme-color" content="#481D2D">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bordo:#481D2D;
+  --vinho:#2D101B;
+  --bronze:#AD8960;
+  --bronze-soft:#C9AB7E;
+  --marfim:#F8F5EF;
+  --marfim-2:#F1EADD;
+  --grafite:#292729;
+  --muted:#6E6259;
+  --line:rgba(72,29,45,.15);
+  --line-bronze:rgba(173,137,96,.45);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--marfim);color:var(--grafite);line-height:1.65;font-size:16.5px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.14}
+.eyebrow{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--bronze);font-weight:600}
+.sec{padding:104px 0}
+.sec-head{max-width:720px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(2rem,3.6vw,2.9rem);margin:14px 0 12px;color:var(--bordo)}
+.sec-head p{color:var(--muted);font-size:1.02rem}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important;animation:none!important}
+}
+
+/* ---------- Cabeçalho ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(248,245,239,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-bronze)}
+.header-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:80px;gap:24px}
+.brand{display:flex;align-items:center;gap:14px;justify-self:start}
+.monogram{width:46px;height:46px;border:1px solid var(--bronze);color:var(--bordo);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.12rem;letter-spacing:.05em}
+.brand-name{font-family:var(--serif);font-size:1.32rem;color:var(--bordo);line-height:1.05}
+.brand-sub{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav.main{display:flex;gap:32px;justify-self:center}
+nav.main a{font-size:.86rem;font-weight:500;letter-spacing:.04em;color:var(--grafite);padding:6px 0;border-bottom:1px solid transparent;transition:color .25s,border-color .25s;white-space:nowrap}
+nav.main a:hover{color:var(--bordo);border-color:var(--bronze)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--bordo);color:var(--marfim);font-weight:600;font-size:.9rem;padding:14px 28px;border:1px solid var(--bordo);transition:background .3s,border-color .3s;cursor:pointer}
+.btn:hover{background:var(--vinho);border-color:var(--bronze)}
+.btn.small{padding:10px 20px;font-size:.82rem;justify-self:end}
+.btn.bronze{background:var(--bronze);border-color:var(--bronze);color:var(--vinho)}
+.btn.bronze:hover{background:var(--bronze-soft);border-color:var(--bronze-soft)}
+.link-claro{font-weight:600;font-size:.92rem;color:var(--marfim);border-bottom:1px solid var(--bronze);padding-bottom:3px;transition:color .25s}
+.link-claro:hover{color:var(--bronze-soft)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px;justify-self:end}
+.burger span{display:block;width:26px;height:2px;background:var(--bordo);margin:6px 0}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--marfim);padding:10px 32px 22px}
+.mobile-menu a{display:block;padding:12px 0;font-weight:500;border-bottom:1px solid var(--line)}
+.mobile-menu a:last-of-type{border-bottom:0}
+.mobile-menu.open{display:block}
+
+/* ---------- Hero (fundo bordô) ---------- */
+.hero{background:var(--bordo);color:var(--marfim);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:22px;border:1px solid rgba(173,137,96,.28);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:68px;align-items:center;padding-top:96px;padding-bottom:104px;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.6rem,5vw,4.2rem);color:var(--marfim);margin:22px 0 6px}
+.hero h1 em{font-style:italic;color:var(--bronze-soft)}
+.hero .sub{font-family:var(--serif);font-size:clamp(1.22rem,2vw,1.5rem);color:rgba(248,245,239,.88);font-weight:500;margin-top:16px;max-width:520px}
+.hero .lead{color:rgba(248,245,239,.62);max-width:470px;margin-top:14px;font-size:.99rem}
+.hero-cta{display:flex;align-items:center;gap:28px;margin-top:38px;flex-wrap:wrap}
+.hero-note{margin-top:28px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(248,245,239,.5)}
+.hero-foto{position:relative}
+.hero-foto::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--line-bronze);pointer-events:none}
+.hero-foto img{width:100%;height:540px;object-fit:cover;position:relative}
+.hero-caption{display:flex;justify-content:space-between;gap:16px;padding-top:18px;color:rgba(248,245,239,.75);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase}
+.hero-caption .bz{color:var(--bronze-soft)}
+
+/* ---------- Faixa institucional ---------- */
+.faixa{border-bottom:1px solid var(--line)}
+.faixa .wrap{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:14px 26px;padding-top:26px;padding-bottom:26px}
+.faixa span{font-family:var(--serif);font-size:1.14rem;color:var(--bordo)}
+.faixa i{color:var(--bronze);font-style:normal;font-size:.8rem}
+
+/* ---------- Áreas ---------- */
+.area-row{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:28px;padding:34px 0;border-top:1px solid var(--line);align-items:baseline}
+.area-row:last-child{border-bottom:1px solid var(--line)}
+.area-num{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--bronze)}
+.area-row h3{font-size:1.65rem;color:var(--bordo)}
+.area-row p{color:var(--muted);font-size:.98rem}
+
+/* ---------- Sobre ---------- */
+.sobre{background:var(--marfim-2)}
+.sobre-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:72px;align-items:start}
+.sobre p{color:var(--muted);margin-bottom:18px}
+.sobre p strong{color:var(--bordo);font-weight:600}
+.sobre .motto{font-family:var(--serif);font-style:italic;font-size:1.32rem;color:var(--bordo);border-left:2px solid var(--bronze);padding-left:20px;margin:28px 0}
+.ficha{margin-top:34px;border-top:1px solid var(--line)}
+.ficha div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.ficha dt{color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;padding-top:3px}
+.ficha dd{font-weight:600;color:var(--bordo);text-align:right}
+.ficha dd a{border-bottom:1px solid var(--bronze)}
+.foto-frame{border:1px solid var(--bronze);padding:12px;background:var(--marfim);max-width:314px;margin-left:auto}
+.foto-frame img{width:290px;height:368px;object-fit:cover}
+.foto-frame figcaption{padding-top:12px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);text-align:center}
+
+/* ---------- Princípios ---------- */
+.principios{background:var(--vinho);color:var(--marfim)}
+.principios h2{color:var(--marfim)}
+.principios .sec-head p{color:rgba(248,245,239,.62)}
+.princ-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.princ{border-top:1px solid var(--line-bronze);padding-top:26px}
+.princ .ic{width:40px;height:40px}
+.princ .ic svg{width:40px;height:40px;stroke:var(--bronze-soft);fill:none;stroke-width:1.3}
+.princ h3{color:var(--marfim);font-size:1.38rem;margin:14px 0 10px}
+.princ p{color:rgba(248,245,239,.64);font-size:.93rem}
+
+/* ---------- Atendimento ---------- */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
+.passo{border:1px solid var(--line);padding:30px 26px;background:#fff}
+.passo .n{font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--bronze)}
+.passo h3{font-size:1.28rem;margin:10px 0 8px;color:var(--bordo)}
+.passo p{color:var(--muted);font-size:.92rem}
+.atend-note{margin-top:36px;padding:22px 26px;border-left:2px solid var(--bronze);background:var(--marfim-2);color:var(--muted);font-size:.95rem;max-width:820px}
+.atend-note strong{color:var(--bordo)}
+
+/* ---------- FAQ ---------- */
+.faq-sec{background:var(--marfim-2)}
+.faq{max-width:860px}
+.faq-item{border-top:1px solid var(--line)}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:24px 4px;font-family:var(--serif);font-size:1.28rem;color:var(--bordo)}
+.faq-q .plus{font-family:var(--sans);font-weight:300;font-size:1.5rem;color:var(--bronze);transition:transform .3s;flex-shrink:0}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a p{padding:0 4px 26px;color:var(--muted);max-width:700px}
+
+/* ---------- Contato ---------- */
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.contato-info p{color:var(--muted);max-width:440px}
+.canal{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.canal:first-of-type{border-top:1px solid var(--line);margin-top:30px}
+.canal .ic{width:44px;height:44px;border:1px solid var(--bronze);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.canal .ic svg{width:20px;height:20px;fill:var(--bordo)}
+.canal small{display:block;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.canal strong{font-family:var(--serif);font-size:1.3rem;color:var(--bordo);font-weight:600}
+form{background:#fff;border:1px solid var(--line);padding:36px}
+form label{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+form .field{margin-bottom:20px}
+form input,form select,form textarea{width:100%;border:1px solid var(--line);background:var(--marfim);padding:13px 14px;font-family:var(--sans);font-size:.95rem;color:var(--grafite);border-radius:0;appearance:none}
+form input:focus,form select:focus,form textarea:focus{outline:1px solid var(--bronze);border-color:var(--bronze)}
+form textarea{resize:vertical;min-height:96px}
+.form-aviso{font-size:.8rem;color:var(--muted);margin-top:16px;line-height:1.55}
+
+/* ---------- Privacidade ---------- */
+.privacidade{padding:72px 0;border-top:1px solid var(--line)}
+.privacidade h2{font-size:1.9rem;margin-bottom:14px;color:var(--bordo)}
+.privacidade p{color:var(--muted);max-width:820px;font-size:.95rem}
+
+/* ---------- Rodapé ---------- */
+footer{background:var(--vinho);color:rgba(248,245,239,.74);padding:72px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:56px;padding-bottom:56px}
+footer .brand-name{color:var(--marfim)}
+footer .brand-sub{color:rgba(248,245,239,.48)}
+footer .monogram{color:var(--bronze-soft)}
+footer h4{font-family:var(--serif);color:var(--marfim);font-size:1.15rem;font-weight:500;margin-bottom:18px}
+footer ul{list-style:none}
+footer li{margin-bottom:10px;font-size:.92rem}
+footer a:hover{color:var(--bronze-soft)}
+.footer-bottom{border-top:1px solid rgba(173,137,96,.25);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8rem;color:rgba(248,245,239,.48)}
+
+/* ---------- WhatsApp flutuante ---------- */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:70;width:54px;height:54px;border-radius:50%;background:var(--bordo);border:1px solid var(--bronze);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(45,16,27,.3);transition:transform .25s,background .25s}
+.wa-float:hover{transform:translateY(-2px);background:var(--vinho)}
+.wa-float svg{width:26px;height:26px;fill:#F8F5EF}
+
+/* ---------- Responsivo ---------- */
+@media (max-width:1080px){
+  nav.main{gap:22px}
+}
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;gap:48px;padding-top:72px;padding-bottom:80px}
+  .hero-foto img{height:420px}
+  .princ-grid,.passos{grid-template-columns:repeat(2,1fr)}
+  .sobre-grid,.contato-grid{grid-template-columns:1fr;gap:48px}
+  .foto-frame{margin:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  nav.main,.header-in .btn{display:none}
+  .burger{display:block}
+  .header-in{grid-template-columns:1fr auto}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .sec{padding:68px 0}
+  .hero::after{inset:10px}
+  .hero-grid{padding-top:56px;padding-bottom:64px}
+  .hero-foto img{height:330px}
+  .hero-caption{flex-direction:column;gap:4px}
+  .area-row{grid-template-columns:52px 1fr;gap:16px}
+  .area-row p{grid-column:2}
+  .princ-grid,.passos{grid-template-columns:1fr}
+  .foto-frame{max-width:244px}
+  .foto-frame img{width:220px;height:279px}
+  .footer-grid{grid-template-columns:1fr;gap:36px}
+  form{padding:26px 20px}
+  .faq-q{font-size:1.12rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="Regina Miranda, Advocacia">
+      <span class="monogram">RM</span>
+      <span>
+        <span class="brand-name">Regina Miranda</span>
+        <span class="brand-sub" style="display:block">Advocacia</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn small" href="https://wa.me/5569993118426" target="_blank" rel="noopener">Entre em contato</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#areas">Áreas de atuação</a>
+    <a href="#atendimento">Atendimento</a>
+    <a href="#contato">Contato</a>
+    <a href="https://wa.me/5569993118426" target="_blank" rel="noopener" style="color:var(--bordo);font-weight:700">Entre em contato pelo WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="eyebrow">Dra. Regina | Advocacia</p>
+      <h1>Segurança jurídica para <em>decisões importantes</em>.</h1>
+      <p class="sub">Orientação jurídica individualizada, com ética, responsabilidade e atenção às particularidades de cada caso.</p>
+      <p class="lead">Atuação em Direito Civil, Previdenciário, de Família e Trabalhista, com consultoria e assessoria jurídica em Porto Velho, Rondônia.</p>
+      <div class="hero-cta">
+        <a class="btn bronze" href="https://wa.me/5569993118426" target="_blank" rel="noopener">Entre em contato</a>
+        <a class="link-claro" href="#areas">Conheça minha atuação</a>
+      </div>
+      <p class="hero-note">Atendimento mediante agendamento</p>
+    </div>
+    <div class="hero-foto reveal">
+      <img src="hero-arquitetura.jpg" alt="Arquitetura clássica em pedra com colunas e arcos" width="960" height="1200">
+      <div class="hero-caption"><span>Porto Velho · Rondônia</span><span class="bz">Consultoria e assessoria jurídica</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAIXA -->
+<div class="faixa">
+  <div class="wrap">
+    <span>Ética profissional</span><i>•</i>
+    <span>Atendimento individualizado</span><i>•</i>
+    <span>Confidencialidade</span><i>•</i>
+    <span>Responsabilidade</span>
+  </div>
+</div>
+
+<!-- ÁREAS -->
+<section class="sec" id="areas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Áreas de atuação</p>
+      <h2>Atuação jurídica</h2>
+      <p>Orientação profissional para diferentes necessidades jurídicas.</p>
+    </div>
+    <div class="reveal">
+      <div class="area-row">
+        <span class="area-num">01</span>
+        <h3>Direito Civil</h3>
+        <p>Orientação e assessoria em questões do dia a dia das relações civis, como contratos, responsabilidade civil e demais demandas que exigem análise jurídica cuidadosa e individualizada.</p>
+      </div>
+      <div class="area-row">
+        <span class="area-num">02</span>
+        <h3>Direito Previdenciário</h3>
+        <p>Suporte em questões ligadas à Previdência Social, com orientação sobre benefícios e direitos previdenciários, a partir da análise do histórico e da situação de cada pessoa.</p>
+      </div>
+      <div class="area-row">
+        <span class="area-num">03</span>
+        <h3>Direito de Família</h3>
+        <p>Atendimento sensível e reservado em questões familiares, conduzido com o cuidado que temas dessa natureza exigem e com atenção às particularidades de cada história.</p>
+      </div>
+      <div class="area-row">
+        <span class="area-num">04</span>
+        <h3>Direito Trabalhista</h3>
+        <p>Orientação em questões decorrentes das relações de trabalho, com análise individualizada de cada situação e esclarecimento sobre os direitos e os caminhos previstos na legislação.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sec sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="reveal">
+      <p class="eyebrow">Sobre</p>
+      <h2 style="font-size:clamp(2rem,3.6vw,2.9rem);margin:14px 0 22px">Conheça a Dra. Regina</h2>
+      <p><strong>Regina de Almeida Miranda</strong> é advogada em Porto Velho, Rondônia, com atuação nas áreas civil, previdenciária, de família e trabalhista, além de consultoria e assessoria jurídica.</p>
+      <p>Em sua visão, a advocacia vai além do conhecimento jurídico: envolve compreender a história de cada pessoa, proteger direitos e buscar soluções reais para as questões apresentadas.</p>
+      <p class="motto">&ldquo;Compreender histórias, proteger direitos, buscar soluções.&rdquo;</p>
+      <p>Seu atendimento é pessoal e reservado, construído com ética e responsabilidade, para que cada decisão seja tomada com informação, clareza e segurança.</p>
+      <dl class="ficha">
+        <div><dt>Nome</dt><dd>Regina de Almeida Miranda</dd></div>
+        <div><dt>Áreas de atuação</dt><dd>Civil · Previdenciário · Família · Trabalhista</dd></div>
+        <div><dt>Localidade</dt><dd>Porto Velho, Rondônia</dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5569993118426" target="_blank" rel="noopener">(69) 99311-8426</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/reginamiranda.adv" target="_blank" rel="noopener">@reginamiranda.adv</a></dd></div>
+        <div><dt>Atendimento</dt><dd>Mediante agendamento</dd></div>
+      </dl>
+    </div>
+    <figure class="foto-frame reveal">
+      <img src="foto-regina.jpg" alt="Retrato profissional da Dra. Regina Miranda em seu ambiente de trabalho" width="580" height="735">
+      <figcaption>Dra. Regina Miranda</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- PRINCÍPIOS -->
+<section class="sec principios">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Princípios profissionais</p>
+      <h2>Compromisso com cada questão jurídica.</h2>
+      <p>Valores que orientam a condução de cada atendimento, do primeiro contato à definição dos próximos passos.</p>
+    </div>
+    <div class="princ-grid">
+      <div class="princ reveal">
+        <span class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L34 9 V19 C34 27 28 33 20 36 C12 33 6 27 6 19 V9 Z"/><path d="M13 20 L18 25 L27 15"/></svg></span>
+        <h3>Ética e responsabilidade</h3><p>Conduta transparente e responsável, em conformidade com as normas que regem a advocacia.</p>
+      </div>
+      <div class="princ reveal">
+        <span class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="17" width="22" height="15" rx="1"/><path d="M14 17 V12 a6 6 0 0 1 12 0 V17"/><circle cx="20" cy="24.5" r="2.4"/></svg></span>
+        <h3>Sigilo profissional</h3><p>As informações compartilhadas no atendimento são tratadas com absoluto sigilo profissional.</p>
+      </div>
+      <div class="princ reveal">
+        <span class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="13" r="6"/><path d="M7 34 C7 26 13 22 20 22 C27 22 33 26 33 34"/></svg></span>
+        <h3>Atendimento individualizado</h3><p>Cada questão é analisada em suas particularidades, sem soluções padronizadas.</p>
+      </div>
+      <div class="princ reveal">
+        <span class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8 H34 V26 H16 L9 32 V26 H6 Z"/><path d="M12 14 H28 M12 19 H23"/></svg></span>
+        <h3>Clareza na orientação jurídica</h3><p>Comunicação acessível e objetiva, para decisões tomadas com plena compreensão.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ATENDIMENTO -->
+<section class="sec" id="atendimento">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Atendimento</p>
+      <h2>Como solicitar atendimento</h2>
+      <p>Um fluxo simples e reservado, pensado para que você saiba exatamente o que esperar em cada etapa.</p>
+    </div>
+    <div class="passos">
+      <div class="passo reveal"><span class="n">01</span><h3>Contato inicial</h3><p>O primeiro contato é feito pelo WhatsApp profissional, de forma simples e reservada.</p></div>
+      <div class="passo reveal"><span class="n">02</span><h3>Compreensão da necessidade jurídica</h3><p>Suas informações iniciais são recebidas para compreender a necessidade e a área da questão.</p></div>
+      <div class="passo reveal"><span class="n">03</span><h3>Orientação profissional</h3><p>Você recebe a orientação jurídica sobre o seu caso, com clareza quanto às possibilidades e aos caminhos existentes.</p></div>
+      <div class="passo reveal"><span class="n">04</span><h3>Definição dos próximos passos</h3><p>Com a orientação recebida, são definidos os próximos passos e as providências necessárias.</p></div>
+    </div>
+    <div class="atend-note reveal"><strong>Importante:</strong> não envie documentos pessoais ou informações sigilosas pelo formulário deste site. Esses dados são tratados diretamente durante o atendimento, com o sigilo que a advocacia exige.</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq-sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Dúvidas frequentes</p>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq reveal">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Como solicitar atendimento jurídico?<span class="plus">+</span></button>
+        <div class="faq-a"><p>O atendimento é solicitado pelo WhatsApp profissional, pelo número (69) 99311-8426, ou pelo formulário desta página. A partir do primeiro contato, são identificadas as informações iniciais e definidos os próximos passos.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Quais são as áreas de atuação?<span class="plus">+</span></button>
+        <div class="faq-a"><p>A atuação abrange Direito Civil, Direito Previdenciário, Direito de Família e Direito Trabalhista, além de consultoria e assessoria jurídica, em Porto Velho, Rondônia.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Quais informações são necessárias no primeiro atendimento?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Para o primeiro contato, bastam seu nome, um telefone para retorno e um breve resumo da sua necessidade. Documentos e informações detalhadas são solicitados apenas durante o atendimento, de forma reservada.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Como são definidos os honorários?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Os honorários são definidos conforme a tabela da OAB/RO e a natureza de cada caso, e são informados de forma clara e antecipada, antes de qualquer compromisso.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Como entrar em contato com a advogada?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Pelo WhatsApp (69) 99311-8426, pelo Instagram @reginamiranda.adv ou pelo formulário de contato desta página. O atendimento é realizado mediante agendamento.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="sec" id="contato" style="padding-top:20px">
+  <div class="wrap contato-grid">
+    <div class="contato-info reveal">
+      <p class="eyebrow">Contato</p>
+      <h2 style="font-size:clamp(2rem,3.6vw,2.9rem);margin:14px 0 14px;color:var(--bordo)">Entre em contato</h2>
+      <p>Solicite informações sobre atendimento e orientação jurídica através dos canais profissionais disponíveis.</p>
+      <div class="canal">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>
+        <span><small>WhatsApp</small><strong>(69) 99311-8426</strong></span>
+      </div>
+      <div class="canal">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></span>
+        <span><small>Instagram</small><strong>@reginamiranda.adv</strong></span>
+      </div>
+      <div class="canal">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.95c0 5.18 6.44 12.44 6.72 12.74a.44.44 0 0 0 .56 0C12.56 21.39 19 14.13 19 8.95 19 5.13 15.87 2 12 2zm0 9.73a2.78 2.78 0 1 1 0-5.56 2.78 2.78 0 0 1 0 5.56z"/></svg></span>
+        <span><small>Localidade</small><strong>Porto Velho, Rondônia</strong></span>
+      </div>
+    </div>
+    <form id="formContato" class="reveal" novalidate>
+      <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" type="text" required autocomplete="name" placeholder="Seu nome completo"></div>
+      <div class="field"><label for="f-tel">Telefone</label><input id="f-tel" name="telefone" type="tel" required autocomplete="tel" placeholder="(00) 00000-0000"></div>
+      <div class="field"><label for="f-assunto">Assunto</label>
+        <select id="f-assunto" name="assunto" required>
+          <option value="">Selecione</option>
+          <option>Direito Civil</option>
+          <option>Direito Previdenciário</option>
+          <option>Direito de Família</option>
+          <option>Direito Trabalhista</option>
+          <option>Consultoria jurídica</option>
+          <option>Outro assunto</option>
+        </select>
+      </div>
+      <div class="field"><label for="f-msg">Mensagem (opcional)</label><textarea id="f-msg" name="mensagem" placeholder="Descreva brevemente a sua necessidade"></textarea></div>
+      <button type="submit" class="btn bronze" style="width:100%;justify-content:center">Enviar pelo WhatsApp</button>
+      <p class="form-aviso">Ao enviar, você será direcionado ao WhatsApp profissional com a mensagem já preenchida. Nenhuma informação é armazenada por este site. Questões sigilosas devem ser tratadas diretamente durante o atendimento profissional.</p>
+    </form>
+  </div>
+</section>
+
+<!-- PRIVACIDADE -->
+<section class="privacidade" id="privacidade">
+  <div class="wrap reveal">
+    <h2>Política de privacidade</h2>
+    <p>Este site tem caráter exclusivamente institucional e informativo. Nenhum dado pessoal é coletado, armazenado ou compartilhado por esta página. As informações preenchidas no formulário são utilizadas apenas para compor a mensagem enviada pelo próprio visitante ao WhatsApp profissional, sem qualquer retenção por este site. O conteúdo aqui apresentado não constitui aconselhamento jurídico para casos concretos.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#inicio">
+          <span class="monogram">RM</span>
+          <span>
+            <span class="brand-name">Regina Miranda</span>
+            <span class="brand-sub" style="display:block">Advocacia</span>
+          </span>
+        </a>
+        <p style="margin-top:20px;font-size:.92rem;max-width:340px">Segurança jurídica para decisões importantes, com orientação individualizada em Porto Velho, Rondônia.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#areas">Áreas de atuação</a></li>
+          <li><a href="#atendimento">Atendimento</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="#privacidade">Política de privacidade</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li>WhatsApp: <a href="https://wa.me/5569993118426" target="_blank" rel="noopener">(69) 99311-8426</a></li>
+          <li>Instagram: <a href="https://www.instagram.com/reginamiranda.adv" target="_blank" rel="noopener">@reginamiranda.adv</a></li>
+          <li>Porto Velho, Rondônia</li>
+          <li>Atendimento mediante agendamento</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Regina Miranda | Advocacia. Todos os direitos reservados.</span>
+      <span>Site institucional de caráter informativo, conforme as normas de publicidade da OAB.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5569993118426" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),menu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight='0px';o.querySelector('.faq-q').setAttribute('aria-expanded','false');});
+      if(!isOpen){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';q.setAttribute('aria-expanded','true');}
+    });
+  });
+
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  document.getElementById('formContato').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var nome=document.getElementById('f-nome').value.trim(),
+        tel=document.getElementById('f-tel').value.trim(),
+        assunto=document.getElementById('f-assunto').value,
+        msg=document.getElementById('f-msg').value.trim();
+    if(!nome||!tel||!assunto){alert('Por favor, preencha nome, telefone e assunto.');return;}
+    var texto='Olá, Dra. Regina. Meu nome é '+nome+'.\nAssunto: '+assunto+'\nTelefone: '+tel+(msg?'\nMensagem: '+msg:'');
+    window.open('https://wa.me/5569993118426?text='+encodeURIComponent(texto),'_blank');
+  });
+})();
+</script>
+</body>
+</html>
